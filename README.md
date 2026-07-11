@@ -1,7 +1,6 @@
 Hearty Mental Health App
 
 Problem:
-
 Mental health challenges such as stress, anxiety, and depressive symptoms continue to affect large segments of the population, yet access to timely, stigma-free support remains limited — particularly in Uganda, where a shortage of trained professionals, high treatment costs, and cultural stigma prevent many people from seeking help. Existing digital tools are either subscription-based, not culturally tailored, or only offer fragmented pieces of support (e.g. journaling only, or a chatbot only).
 
 Solution:
