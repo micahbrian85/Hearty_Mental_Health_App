@@ -13,3 +13,7 @@ Setup Instructions:
 
 The app is currently being hosted on Bolt servers. Use this link to launch:
 https://hearty-mental-health-r7ap.bolt.host
+
+Email: micahbrian85@gmail.com
+
+Password: 123@h34rty
